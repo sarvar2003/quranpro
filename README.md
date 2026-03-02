@@ -1,6 +1,9 @@
+[![PyPI version](https://img.shields.io/pypi/v/your-package-name.svg)](https://pypi.org/project/quranpro/)
+[![Python Versions](https://img.shields.io/pypi/pyversions/your-package-name.svg)](https://pypi.org/project/quranpro/)
+[![License](https://img.shields.io/pypi/l/your-package-name.svg)](https://pypi.org/project/quranpro/)
 # QuranPro
 
-Professional Quran API for Python
+Bismillahi Rohmanir Rohim. This is a professional Quran API for Python. You can get ayahs in their original form and get translations in 9 different languages. Also, you can get recitations by the 5 top reciters of the Quran. Please notify me if you find any bugs or inconveniences. If you find the package helpful, make dua for me. Barakallahu Feek. 
 
 ## Installation
 
